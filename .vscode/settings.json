@@ -1,0 +1,4 @@
+{
+    // Cambiar los iconos de Angular a NestJS
+    "material-icon-theme.activeIconPack": "nest"
+}
